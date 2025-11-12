@@ -1,0 +1,32 @@
+/* ==== Sidebar Scroll Fix ==== */
+.sidebar-body {
+    max-height: calc(100vh - 60px);
+    /* biar sesuai tinggi layar */
+    overflow-y: auto;
+    /* aktifkan scroll vertikal */
+    overflow-x: hidden;
+    /* sembunyikan scroll horizontal */
+    scrollbar-width: thin;
+    /* untuk Firefox */
+    scrollbar-color: #888 #f1f1f1;
+    /* warna scrollbar di Firefox */
+}
+
+/* Scrollbar untuk Chrome, Edge, dan Safari */
+.sidebar-body::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar-body::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 10px;
+}
+
+.sidebar-body::-webkit-scrollbar-thumb:hover {
+    background-color: #555;
+}
+
+/* Scroll halus di seluruh halaman */
+html {
+    scroll-behavior: smooth;
+}
